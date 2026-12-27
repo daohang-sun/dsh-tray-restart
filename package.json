@@ -38,9 +38,6 @@
     "README.md",
     "LICENSE"
   ],
-  "engines": {
-    "dsh": "^0.4.0-rc.1"
-  },
   "dsh": {
     "manifestVersion": 1,
     "bundle": {
