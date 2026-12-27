@@ -28,7 +28,7 @@
 
 - **Windows**（`win32`），且是打包版 **DSH Desktop**（存在 `resources\app.asar` 或解包形态的 `resources\app\lib\main.js`）；`web` 配置、开发模式启动会自动跳过（状态为 `unavailable`）。
 - 当前安装目录写权限：补丁需要写入 `app.asar` 或 `lib/main.js`，并在 `%DSH_HOME%\tray-restart`（默认 `%USERPROFILE%\.dsh\tray-restart`）保存备份与状态。没有写权限时状态文件记录 `error`，不影响 DSH 运行。
-- 兼容 DSH **0.3.0-rc.5** 系列（`engines.dsh: ^0.3.0-rc.5`）。补丁绑定桌面外壳的代码结构，DSH 大版本改动外壳时锚点可能失配（状态 `unsupported`，不会写入）。
+- 兼容 DSH **0.4.0-rc.1** 及同系列版本（`engines.dsh: ^0.4.0-rc.1`）。补丁绑定桌面外壳的代码结构，DSH 大版本改动外壳时锚点可能失配（状态 `unsupported`，不会写入）。
 
 ## 安装
 
@@ -160,7 +160,7 @@ $env:ELECTRON_RUN_AS_NODE = $null
 
 ## 插件清单
 
-- `package.json` 声明 `dsh.bundle.patch`（`cordis.patch.yml`）、`dsh.bundle.platforms: ["win32"]`、`engines.dsh: ^0.3.0-rc.5`、`license: MIT`。
+- `package.json` 声明 `dsh.bundle.patch`（`cordis.patch.yml`）、`dsh.bundle.platforms: ["win32"]`、`engines.dsh: ^0.4.0-rc.1`、`license: MIT`。
 - 导出 `./locale/*.json` 与 `./icon`；`locale/en.json`、`locale/zh.json` 提供 `meta.title` 与 `meta.description`。
 - `icon.svg` 为 36×36 原创图标。
 
