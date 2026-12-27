@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Tray restart",
-    "description": "Adds “Restart DeepSeek Harness” to the Windows tray menu of DSH Desktop and re-applies the shell patch after DSH upgrades. The entry restarts the whole app (Host included) without asking, so running tasks are interrupted. Restart DSH once after installing: tray → Quit DeepSeek Harness → reopen. The entry is a non-official patch to the desktop shell; it needs write access to the DSH installation directory and is Windows-only. Disabling or removing the plugin restores the shipped shell."
+    "description": "Adds “Restart DeepSeek Harness” to the Windows tray menu: one click relaunches the whole app (interrupting running tasks), upgrades re-patch automatically, and disabling or removing the plugin restores the stock shell."
   }
 }

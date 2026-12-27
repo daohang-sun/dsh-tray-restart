@@ -1,8 +1,8 @@
 {
   "name": "dsh-tray-restart",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
-  "description": "Adds “重启 DeepSeek Harness” to the Windows tray menu of DSH Desktop and re-applies the shell patch after every DSH update.",
+  "description": "Adds “Restart DeepSeek Harness” to the Windows tray menu, keeps the shell patch applied across DSH upgrades, and restores the stock shell when disabled.",
   "type": "module",
   "main": "./index.js",
   "license": "MIT",
