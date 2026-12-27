@@ -1,0 +1,53 @@
+{
+  "name": "dsh-tray-restart",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adds “重启 DeepSeek Harness” to the Windows tray menu of DSH Desktop and re-applies the shell patch after every DSH update.",
+  "type": "module",
+  "main": "./index.js",
+  "license": "MIT",
+  "author": "daohang-sun",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/daohang-sun/dsh-tray-restart.git"
+  },
+  "homepage": "https://github.com/daohang-sun/dsh-tray-restart#readme",
+  "bugs": {
+    "url": "https://github.com/daohang-sun/dsh-tray-restart/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "windows",
+    "tray"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "tools",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml",
+      "platforms": [
+        "win32"
+      ]
+    }
+  }
+}

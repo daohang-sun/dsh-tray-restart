@@ -1,0 +1,4 @@
+# dsh-tray-restart: inserts the tray-restart installer into the profile's layer stack.
+- insert:
+    - id: dsh-tray-restart
+      name: dsh-tray-restart

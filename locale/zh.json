@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "托盘重启",
+    "description": "在 Windows 版 DSH Desktop 的系统托盘右键菜单中加入“重启 DeepSeek Harness”，并在 DSH 升级后自动重新应用外壳补丁。点击后立即重启整个应用（含 Host），不弹确认框，正在运行的任务会中断。安装后请重启一次 DSH（托盘 → 退出 DeepSeek Harness → 重新打开）。“重启”项通过改写桌面外壳实现，属于非官方补丁，需要安装目录写权限，仅支持 Windows；关闭或卸载插件时会自动还原外壳。"
+  }
+}
